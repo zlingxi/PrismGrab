@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.2.4-6B4CE6" alt="version">
+  <img src="https://img.shields.io/badge/version-1.2.5-6B4CE6" alt="version">
   <img src="https://img.shields.io/badge/platform-Windows x64%20%7C%20macOS (Apple Silicon && Intel x64)-blue" alt="platform">
   <img src="https://img.shields.io/badge/python-3.12+-3776AB" alt="python">
   <img src="https://img.shields.io/badge/license-Proprietary-red" alt="license">
@@ -129,7 +129,7 @@ PrismGrab 完整支持 **Apple Silicon（M 系列芯片）** 与 **Intel 芯片*
 
 1. 打开 **设置**，按习惯配置保存路径、Cookie 目录与输出目录结构
 2. 复制目标图库 / 作品链接，粘贴至主页输入框
-3. 点击 **🚀 创建下载任务**，等待资源抓取完成
+3. 点击 **创建下载任务**，等待资源抓取完成
 
 **方式二：浏览器右键（需先装扩展，见下一节）**
 
